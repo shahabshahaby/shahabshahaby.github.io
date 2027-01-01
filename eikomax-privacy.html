@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eikomax privacy policy</title>
+<!-- The same text is in the app: ui/Privacy.kt. PrivacyTest fails when they differ. -->
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:2rem 1.2rem;color:#1d1830;background:#fff}
+h1{font-size:1.9rem;line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}
+@media(prefers-color-scheme:dark){body{color:#ece8f6;background:#15101f}a{color:#ffb08f}}
+</style>
+</head>
+<body>
+<h1>Eikomax privacy policy</h1>
+<p>Last changed: 1 January 2027. This policy is for the Eikomax app for Android phones, Android Auto, Android TV and Google TV, made by an independent developer in Canada. Contact: <a href="mailto:Mshsoftworks@gmail.com">Mshsoftworks@gmail.com</a>.</p>
+
+<h2>In short</h2>
+<p>Eikomax has no accounts, no ads and no tracking of its own. What you add stays on your devices, and on the ones you share a profile with. We only receive something from you if you send a report about a problem yourself.</p>
+
+<h2>What is kept on your device</h2>
+<ul>
+<li>The channels, lists, links and cameras you add, their order and names, your profiles, and your settings.</li>
+<li>User names and passwords for subscriptions and cameras, if you enter them. They are kept in the app's private storage and used only to connect to the service or camera they belong to. Of a profile's PIN only a scrambled form is kept, which can't be turned back into the digits. If you forget it, your phone's own lock confirms that it's you: Android checks your fingerprint, face or screen code, and only tells the app yes.</li>
+<li>Which channel you watched last, and which links worked.</li>
+<li>For a while, logos, programme guides and, if you leave it on, up to an hour of each channel you watch, so you can go back in time.</li>
+<li>A small still picture of what each of your cameras shows, for its tile in the menu. These are only held in memory: they're never saved, and gone when the app closes. The app doesn't record your cameras, and nobody but you gets to see them.</li>
+<li>If the app ever closes by itself, a note of what it did in the last minutes before. It stays on your device until you send a report or remove the app.</li>
+</ul>
+<p>None of this is sent to us, but for what you put in a report yourself (see below). The app keeps it out of Android's backup.</p>
+
+<h2>What the app connects to</h2>
+<p>To work, the app connects straight from your device to:</p>
+<ul>
+<li>the servers of the channels, lists, subscriptions and programme guides you use;</li>
+<li>the cameras you add, on your own network;</li>
+<li>public databases with channel names and logos (iptv-org, hosted by GitHub) and with traffic cameras (the road agencies of California and Iowa). The channel database is fetched as a whole, so it isn't told which channels you have;</li>
+<li>the websites where those logos are kept, which can be anywhere. They can see which logo is fetched;</li>
+<li>a time server (Google's, else Cloudflare's) for the clock; it's only asked what time it is.</li>
+</ul>
+<p>As with any website, those servers see your IP address and what is asked of them. Their own privacy policies apply. Some channels and lists use connections that are not encrypted, because their providers offer nothing else. A login you enter for such a service is then sent to it unencrypted.</p>
+
+<h2>Your phone and your TV</h2>
+<p>If you connect the app on your phone and your TV, they share the profiles you choose: your channels, lists and cameras, and the logins those need. This goes straight from one to the other over your home network, encrypted, and through no server. The TV also keeps the name of each phone it's connected with, and when that phone last reached it. On your home Wi-Fi the phone also looks for the TV by itself now and then while the app is closed, so both stay the same.</p>
+
+<h2>Sharing a profile</h2>
+<p>If you share a profile with another phone, that phone gets its channels, lists and cameras with the logins they need, over your home network. The app doesn't show those logins there. Only share with people you trust, and change a password if you no longer do.</p>
+
+<h2>Reports you send</h2>
+<p>If something goes wrong you can send a report from the app (Settings, Report a problem). Nothing is sent unless you press Send. A report has:</p>
+<ul>
+<li>what you write, the pictures you add (the app can take one of its own screen if you ask it to), and your email address if you give one;</li>
+<li>details for finding the mistake: the app's version, the device and its Android version, language and time zone, the size of the screen, the kind and speed of the connection, free space and memory, some of the app's settings, how many channels, lists, cameras and profiles there are, what the app did lately, and why it closed if it did. All of it is in detail for the last five minutes before you opened the form: which of its screens were open, how channels and cameras played (as “channel A” and “channel B”, never by name), and how lists, casting, the car and your TV connected. That is only kept in memory, unless the app closes by itself (see above). If you ask for a new option, only the version, the device, its connection and free space go along.</li>
+</ul>
+<p>Links, logins, PINs, and the names of your channels and categories are left out. You can read these details before you send them. The report goes encrypted through Google Apps Script to our Google mailbox. We use it only to find and mend the problem and to answer you. To read and sort reports we may use an AI assistant (Claude, by Anthropic), which then processes what's in them for us. We sell them to nobody and share them with nobody else, and delete a report when it's no longer needed, at the latest after a year. Ask us, and we delete it sooner.</p>
+<h2>Backups</h2>
+<p>A backup you make is a file on your device, or on the TV or phone you pass it to over your home network. It goes nowhere else unless you put it there yourself. With a password it's encrypted. Without one, logins, the PIN and locks are left out of it.</p>
+<h2>Google services in the app</h2>
+<ul>
+<li><b>Google Cast</b>, for playing a channel on another TV, collects anonymous information about how casting is used. According to Google it doesn't log titles or addresses of what you play. The channel itself goes from your phone to that TV over your home network.</li>
+<li><b>Google code scanner</b>, for reading the code on your TV, works on your phone. Google may collect information about the device and the app, and about how well it works. According to Google, pictures and results aren't stored.</li>
+<li><b>Android Auto</b>, in the car, gets the names and logos of your channels from the app, to show them there, and tells it what you choose. If you ask for a channel by voice, Google Assistant turns what you say into words; the app only gets the words. Your cameras aren't shown in the car.</li>
+</ul>
+<p>See Google's privacy policy at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. If you install the app from Google Play, Google also gives us reports about crashes and installations that don't say who you are, if you've allowed that in Android.</p>
+
+<h2>Keeping and deleting</h2>
+<p>You can remove any list, channel, subscription or camera in the app; its login is deleted with it. If your phone and TV are connected, it is removed from both the next time they connect. A profile you share with another phone is deleted there, logins included, when you remove that phone and it next reaches the TV, or after 14 days without reaching it. Uninstalling the app deletes everything it kept on that device, but not backup files you saved somewhere else. We hold nothing about you that we could delete, unless you sent a report or wrote to us: ask, and we delete it.</p>
+
+<h2>Children</h2>
+<p>The app isn't aimed at children, and we don't knowingly collect anything about them. A Kids profile sends us nothing either.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version comes with a new date, in the app and on its web page.</p>
+</body>
+</html>
